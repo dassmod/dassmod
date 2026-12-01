@@ -1,6 +1,6 @@
 # Hi, I'm Das
 
-Solution Engineer. I ship AI agents in production and build the tools that make their runs verifiable. Plain Strata, a podcast on decentralized AI.
+Solution Engineer. I ship AI agents in production and build the tools that make their runs verifiable. Plain Strata, a podcast on AI verifiability and safety.
 
 ## What I'm about
 
@@ -18,7 +18,7 @@ I believe technology should spread capability, not concentrate it. Blockchain ca
 
 ## Plain Strata
 
-A twice-weekly podcast and newsletter on decentralized AI, layer by layer. Full depth, plain language, no hype. [Website](https://plainstrata.com/)
+A podcast and newsletter on AI verifiability and safety. Full depth, plain language, no hype. [Website](https://plainstrata.com/)
 
 ## Skills
 
