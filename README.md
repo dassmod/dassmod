@@ -1,32 +1,49 @@
 # Hi, I'm Das
 
-Solution Engineer. I ship AI agents in production and build the tools that make their runs verifiable. Plain Strata, a podcast on AI verifiability and safety.
+AI Engineer. I build agents that do the work end to end, and the evals and replay tools that show when to trust them.
+
+## At work
+
+At [Newo.ai](https://newo.ai) I own and maintain an AI service that automates the work of my whole department. The MVP is working, and I am extending it to the full loop.
+
+- **From report to tested fix.** A report lands in Slack. The service picks it up, triages it, opens the tickets and hands them to an investigator agent, which gathers the evidence, fixes the problem, tests the fix in chat and by voice, and comes back with the result.
+- **From spec to finished agent.** A spec goes in, a finished voice or chat agent comes out.
+- **One human gate.** An engineer is asked once, before anything reaches a production account.
+
+The code belongs to my employer, so there is no repo to show. I learned that work by doing it by hand first: more than 50 voice and chat agents from scratch in my first year.
+
+## In the open
+
+- **[auditable-front-desk](https://github.com/dassmod/auditable-front-desk)**: a receptionist agent whose every booking leaves a trace a stranger can re-check. What it checks: every decision the guards made. What it does not: whether the inputs it was given were true. It runs as a FastAPI service in Docker, and a scored eval suite is next.
+
+- **[proof-of-agent-run](https://github.com/dassmod/proof-of-agent-run)**: a replay engine for AI agent runs. It re-derives the steps a machine can re-derive and reports what matched, what diverged, and what it could not check.
+
+- **[smart-repetition-agent](https://github.com/dassmod/smart-repetition-agent)**: a LangGraph tutor over my own notes. It asks real questions, grades the answers with Claude, schedules reviews with FSRS, and settles proof of learning on Ethereum Sepolia.
+
+- **Solidity fundamentals**: course projects rebuilt properly. [nft-gated-dao](https://github.com/dassmod/nft-gated-dao) has 36 tests, mutation-checked, and a repaired frontend.
+
+## AI safety research
+
+Weekend research sprints with [Apart Research](https://apartresearch.com), each one written up as a report.
+
+- Swarm Alignment Hackathon, November 2026, team of two: **top 10% of 437 submissions**
+- AI x Epistemics Research Sprint, November 2026, solo: **top 25% of 466 submissions**
+
+## Plain Strata
+
+A podcast and newsletter on AI verifiability and safety: how we check what an AI did, and how we know it is safe to rely on. Full depth, plain language, no hype. [Website](https://plainstrata.com/)
+
+## What I reach for
+
+**Agents:** Python · Claude Agent SDK · multi-agent orchestration · MCP · LangGraph · RAG
+
+**Evals and checks:** test sets and graders · tracing and replay · repeated identical runs · preregistered experiments
+
+**Around them:** FastAPI · Docker · SQL · Twilio and WebRTC · Solidity and Foundry
 
 ## What I'm about
 
 I believe technology should spread capability, not concentrate it. Blockchain can change how trust works between people, and AI can make ordinary people more capable. I want to build where the two meet: AI that no single company holds the off switch for, and agents whose runs anyone can check.
-
-## Building
-
-- **[auditable-front-desk](https://github.com/dassmod/auditable-front-desk)**: a receptionist agent whose every booking leaves a trace a stranger can re-check. What it checks: every decision the guards made. What it does not: whether the inputs it was given were true.
-
-- **[proof-of-agent-run](https://github.com/dassmod/proof-of-agent-run)**: a replay engine for AI agent runs. It re-derives the steps a machine can re-derive and reports what matched, what diverged, and what it could not check.
-
-- **[smart-repetition-agent](https://github.com/dassmod/smart-repetition-agent)**: reads my notes, asks questions with Claude, schedules reviews with FSRS, and settles proof of learning on Ethereum Sepolia.
-
-- **Solidity fundamentals**: course projects rebuilt properly. [nft-gated-dao](https://github.com/dassmod/nft-gated-dao) (36 tests, mutation-checked, repaired frontend), chainlink-vrf-raffle, chainlink-price-feed-crowdfund.
-
-## Plain Strata
-
-A podcast and newsletter on AI verifiability and safety. Full depth, plain language, no hype. [Website](https://plainstrata.com/)
-
-## Skills
-
-**AI and agents:** Python · LLM APIs and tool calling (OpenAI-compatible, Claude) · Claude Agent SDK · agent tracing and replay · voice (Twilio, WebRTC)  
-
-**Blockchain:** Solidity · Foundry · EVM · web3.py  
-
-**Learning now:** FastAPI · LangGraph · RAG · LLM evaluation
 
 ## Connect
 
