@@ -8,7 +8,7 @@ At [Newo.ai](https://newo.ai) I own and maintain an AI service that automates th
 
 - **From report to tested fix.** A report lands in Slack. The service picks it up, triages it, opens the tickets and hands them to an investigator agent, which gathers the evidence, fixes the problem, tests the fix in chat and by voice, and comes back with the result.
 - **From spec to finished agent.** A spec goes in, a finished voice or chat agent comes out.
-- **One human gate.** An engineer is asked once, before anything reaches a production account.
+- **One human gate.** The service asks an engineer once, before anything reaches a production account.
 
 The code belongs to my employer, so there is no repo to show. I learned that work by doing it by hand first: more than 50 voice and chat agents from scratch in my first year.
 
