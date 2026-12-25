@@ -37,11 +37,11 @@ A podcast and newsletter on AI verifiability and safety: how we check what an AI
 
 ## What I reach for
 
-**Agents:** Python · Claude Agent SDK · multi-agent orchestration · MCP · LangGraph · RAG
+**In the open repos:** Python · Claude API · LangGraph · tool calling with guards in plain code · retrieval by meaning with local embeddings (the retrieval step of RAG) · FastAPI · Docker · GitHub Actions · Solidity and Foundry
 
-**Evals and checks:** test sets and graders · tracing and replay · repeated identical runs · preregistered experiments
+**Evals and checks:** test sets and graders · tracing and replay · tests checked by planted code breaks · repeated identical runs · preregistered experiments
 
-**Around them:** FastAPI · Docker · SQL · Twilio and WebRTC · Solidity and Foundry
+**In private code, at work and in my own agent systems:** Claude Agent SDK · multi-agent orchestration · MCP servers · SQL · Twilio and WebRTC
 
 ## What I'm about
 
