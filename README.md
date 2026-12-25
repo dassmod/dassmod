@@ -14,13 +14,13 @@ The code belongs to my employer, so there is no repo to show. I learned that wor
 
 ## In the open
 
-- **[auditable-front-desk](https://github.com/dassmod/auditable-front-desk)**: a receptionist agent whose every booking leaves a trace a stranger can re-check. What it checks: every decision the guards made. What it does not: whether the inputs it was given were true. It runs as a FastAPI service in Docker, and a scored eval suite is next.
+- **[auditable-front-desk](https://github.com/dassmod/auditable-front-desk)**: a receptionist agent whose every booking leaves a trace a stranger can re-check. The model proposes a booking, three guards in plain code decide, and a replay re-runs each deterministic step of the trace. Replay does not check the model's own choices, or whether the inputs were true. An eval set of nine cases scores the bookings and the refusals: in the first model run, 8 of 9 cases pass in every run. It runs as a FastAPI service in Docker.
 
 - **[proof-of-agent-run](https://github.com/dassmod/proof-of-agent-run)**: a replay engine for AI agent runs. It re-derives the steps a machine can re-derive and reports what matched, what diverged, and what it could not check.
 
-- **[smart-repetition-agent](https://github.com/dassmod/smart-repetition-agent)**: a LangGraph tutor over my own notes. It asks real questions, grades the answers with Claude, schedules reviews with FSRS, and settles proof of learning on Ethereum Sepolia.
+- **[smart-repetition-agent](https://github.com/dassmod/smart-repetition-agent)**: a LangGraph tutor over my own notes. Claude asks free-text questions and grades the answers, FSRS schedules the reviews, and a signed proof of learning settles on Ethereum Sepolia (testnet). Parked since August 2026.
 
-- **Solidity fundamentals**: course projects rebuilt properly. [nft-gated-dao](https://github.com/dassmod/nft-gated-dao) has 36 tests, mutation-checked, and a repaired frontend.
+- **Solidity coursework**: [nft-gated-dao](https://github.com/dassmod/nft-gated-dao) is a course project ported from Hardhat to Foundry. It has 36 tests, and they catch five hand-made mutations.
 
 ## AI safety research
 
