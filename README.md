@@ -10,7 +10,7 @@ At [Newo.ai](https://newo.ai) I own and maintain an AI service that automates th
 - **From spec to finished agent.** A spec goes in, a finished voice or chat agent comes out.
 - **One human gate.** The service asks an engineer once, before anything reaches a production account.
 
-The code belongs to my employer, so there is no repo to show. I learned that work by doing it by hand first: more than 50 voice and chat agents from scratch in my first year.
+The code belongs to my employer, so there is no repo to show. I know that work from the inside: more than 50 voice and chat agents from scratch in my first year.
 
 ## In the open
 
@@ -33,7 +33,7 @@ A podcast and newsletter on AI verifiability and safety: how we check what an AI
 
 ## Coursework
 
-[nft-gated-dao](https://github.com/dassmod/nft-gated-dao) is a Solidity course project ported from Hardhat to Foundry. It has 36 tests, and they catch five hand-made mutations.
+[nft-gated-dao](https://github.com/dassmod/nft-gated-dao) is a Solidity course project ported from Hardhat to Foundry. It has 36 tests, and they catch five planted mutations.
 
 ## What I reach for
 
