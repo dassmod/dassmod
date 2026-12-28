@@ -1,6 +1,6 @@
 # Hi, I'm Das
 
-AI Engineer. I build agents that do the work end to end, and the evals that show when to trust them.
+AI Engineer. I build AI agents that do the work end to end, and the evals that show when to trust them.
 
 ## At work
 
